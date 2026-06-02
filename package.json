@@ -1,0 +1,20 @@
+{
+  "name": "wisata",
+  "version": "1.0.0",
+  "description": "Projek pemrograman web - aplikasi wisata sederhana",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "wisata",
+    "tourism",
+    "express"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
